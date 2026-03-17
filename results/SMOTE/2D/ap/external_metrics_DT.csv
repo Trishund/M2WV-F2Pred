@@ -1,0 +1,2 @@
+algorithm,descriptor,dataset,pipeline,external_accuracy,external_precision,external_recall,external_specificity,external_f1,external_auc,external_mcc,external_bacc,n_external_compounds,n_external_active,n_external_inactive
+DT,ap,SMOTE,B,0.825,0.7407407407407407,1.0,0.65,0.851063829787234,0.83125,0.693888666488711,0.825,40,20,20

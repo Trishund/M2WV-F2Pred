@@ -1,0 +1,2 @@
+algorithm,descriptor,dataset,pipeline,test_accuracy,test_precision,test_recall,test_specificity,test_f1,test_auc,test_mcc,test_bacc,n_test_compounds,n_test_active,n_test_inactive
+XGB,pubchem,SMOTE,B,0.875,0.6875,0.9166666666666666,0.8611111111111112,0.7857142857142857,0.9722222222222222,0.7144345083117603,0.8888888888888888,48,12,36

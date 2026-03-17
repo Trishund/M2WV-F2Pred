@@ -1,0 +1,27 @@
+ensemble_type               : weighted_soft_voting
+n_models_in_ensemble        : 17
+selection_threshold         : ext_acc >= 0.90
+voting_threshold            : 0.5
+weighting_metric            : ext_mcc (normalised)
+
+weighted_voting_accuracy    : 0.9500
+weighted_voting_mcc         : 0.9045
+weighted_voting_auc         : 0.9875
+weighted_voting_sensitivity : 1.0000
+weighted_voting_specificity : 0.9000
+weighted_voting_f1          : 0.9524
+weighted_voting_TP          : 20
+weighted_voting_TN          : 18
+weighted_voting_FP          : 2
+weighted_voting_FN          : 0
+
+equal_voting_accuracy       : 0.9500
+equal_voting_mcc            : 0.9045
+equal_voting_auc            : 0.9875
+
+best_single_base_model      : SVM_ap_modred_dataset_A
+best_single_base_accuracy   : 0.9250
+best_single_base_mcc        : 0.8597
+
+CHAMPION                    : weighted_soft_voting
+CHAMPION_ACCURACY           : 0.9500

@@ -1,0 +1,2 @@
+algorithm,descriptor,dataset,pipeline,external_accuracy,external_precision,external_recall,external_specificity,external_f1,external_auc,external_mcc,external_bacc,n_external_compounds,n_external_active,n_external_inactive
+LGBM,modred,dataset_B,B,0.75,0.7272727272727273,0.8,0.7,0.7619047619047619,0.8375,0.502518907629606,0.75,40,20,20

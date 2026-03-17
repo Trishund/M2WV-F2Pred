@@ -1,0 +1,12 @@
+feature_name,importance
+3d_PMI1,213
+3d_NumHDonors,113
+3d_TPSA,100
+3d_MolLogP,88
+3d_NumSaturatedRings,69
+3d_RadiusOfGyration,67
+3d_NPR2,67
+3d_NumHAcceptors,62
+3d_NumRotatableBonds,49
+3d_NPR1,45
+3d_NumAromaticRings,21

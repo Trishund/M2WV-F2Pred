@@ -1,0 +1,21 @@
+winning_approach              : SMOTE
+mean_ext_mcc_undersampling    : 0.6407
+mean_ext_mcc_smote            : 0.6824
+median_ext_mcc_undersampling  : 0.6508
+median_ext_mcc_smote          : 0.7000
+top_quartile_ext_mcc_under    : 0.7017
+top_quartile_ext_mcc_smote    : 0.7509
+n_pfv_columns_total           : 17
+n_models_passed_two_gate      : 17
+n_pfv_features_selected       : 10
+ext_acc_threshold             : 0.9
+val_mcc_threshold             : 0.3
+best_meta_learner             : SVM
+missing_pfv_cells_0.5        : 1776
+meta_learner_cv_mcc           : 0.8551
+meta_learner_external_mcc     : 0.0000
+meta_learner_external_auc     : 0.5000
+meta_learner_external_acc     : 0.5000
+best_single_base_model        : SVM_ap_modred_dataset_A
+best_single_base_ext_mcc      : 0.8597
+mdgi_leakage_note              : MDGI ranking on full 240 training compounds — consistent with M3S paper. Known accepted approximation.

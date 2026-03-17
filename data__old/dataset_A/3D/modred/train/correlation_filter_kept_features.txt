@@ -1,0 +1,10 @@
+3d_PMI1
+3d_NPR1
+3d_RadiusOfGyration
+3d_MolLogP
+3d_NumHAcceptors
+3d_NumHDonors
+3d_NumRotatableBonds
+3d_NumAromaticRings
+3d_NumSaturatedRings
+3d_TPSA

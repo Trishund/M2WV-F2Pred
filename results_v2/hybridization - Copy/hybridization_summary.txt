@@ -1,0 +1,16 @@
+winning_approach: SMOTE
+mean_ext_mcc_undersampling: 0.6407
+mean_ext_mcc_smote: 0.6824
+median_ext_mcc_undersampling: 0.6508
+median_ext_mcc_smote: 0.7000
+top_quartile_ext_mcc_undersampling: 0.7017
+top_quartile_ext_mcc_smote: 0.7509
+n_pfv_columns_total: 77
+n_pfv_features_selected: 30
+missing_pfv_cells_filled_with_0.5: 3696
+meta_svm_cv_mcc: 0.7339
+meta_svm_external_mcc: 0.7586
+meta_svm_external_auc: 0.9200
+best_single_base_model: SVM_ap_modred_dataset_A
+best_single_base_ext_mcc: 0.8597
+mdgi_leakage_note: MDGI RF ranker trained on full 240-compound training set — consistent with M3S paper methodology. Known accepted approximation.

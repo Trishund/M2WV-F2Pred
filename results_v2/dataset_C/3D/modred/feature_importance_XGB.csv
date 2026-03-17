@@ -1,0 +1,12 @@
+feature_name,importance
+3d_NumSaturatedRings,0.15172157
+3d_PMI1,0.13440907
+3d_NumRotatableBonds,0.10335215
+3d_RadiusOfGyration,0.10253246
+3d_NumAromaticRings,0.09344021
+3d_NumHAcceptors,0.081905566
+3d_NPR2,0.079762146
+3d_NPR1,0.07842116
+3d_NumHDonors,0.06771619
+3d_TPSA,0.055941116
+3d_MolLogP,0.050798316

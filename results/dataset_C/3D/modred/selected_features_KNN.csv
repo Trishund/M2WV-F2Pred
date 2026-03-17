@@ -1,0 +1,6 @@
+feature_name,selection_stage
+3d_RadiusOfGyration,rfe
+3d_NumRotatableBonds,rfe
+3d_NumAromaticRings,rfe
+3d_NumSaturatedRings,rfe
+3d_TPSA,rfe

@@ -1,0 +1,2 @@
+algorithm,descriptor,dataset,pipeline,n_models_in_stack,n_models_selected,external_accuracy,external_precision,external_recall,external_specificity,external_f1,external_auc,external_mcc,external_bacc,n_external_compounds,n_external_active,n_external_inactive
+meta_SVM,PFV_FS,SMOTE,stack,17,10,0.5,0.0,0.0,1.0,0.0,0.5,0.0,0.5,40,20,20

@@ -1,0 +1,2 @@
+algorithm,descriptor,dataset,pipeline,test_accuracy,test_precision,test_recall,test_specificity,test_f1,test_auc,test_mcc,test_bacc,n_test_compounds,n_test_active,n_test_inactive
+SVM,pubchem_modred,SMOTE,A,0.9375,0.9090909090909091,0.8333333333333334,0.9722222222222222,0.8695652173913043,0.9814814814814815,0.8299275201966066,0.9027777777777778,48,12,36

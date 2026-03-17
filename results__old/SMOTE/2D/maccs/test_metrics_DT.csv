@@ -1,0 +1,2 @@
+algorithm,descriptor,dataset,pipeline,test_accuracy,test_precision,test_recall,test_specificity,test_f1,test_auc,test_mcc,test_bacc,n_test_compounds,n_test_active,n_test_inactive
+DT,maccs,SMOTE,B,0.8333333333333334,0.625,0.8333333333333334,0.8333333333333334,0.7142857142857143,0.8969907407407406,0.6123724356957945,0.8333333333333334,48,12,36

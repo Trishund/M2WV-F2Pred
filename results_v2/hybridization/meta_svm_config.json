@@ -1,0 +1,29 @@
+{
+  "meta_learner": "SVM",
+  "best_C": 10.0,
+  "best_m_n_features": 10,
+  "n_pfv_features_total": 17,
+  "n_pfv_features_selected": 10,
+  "winning_approach": "SMOTE",
+  "n_base_classifiers_total": 308,
+  "n_base_classifiers_passing": 17,
+  "ext_acc_threshold": 0.9,
+  "val_mcc_threshold": 0.3,
+  "cv_mcc_at_optimal": 0.8551,
+  "cv_std_at_optimal": 0.0921,
+  "tuning_method": "two_gate_filter_then_joint_grid_search",
+  "missing_pfv_fill_value": 0.5,
+  "C_candidates_evaluated": [
+    0.01,
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "subset_size_candidates": [
+    10,
+    17
+  ],
+  "total_combinations": 14,
+  "mdgi_leakage_note": "MDGI ranking on full 240 training compounds \u2014 consistent with M3S paper"
+}

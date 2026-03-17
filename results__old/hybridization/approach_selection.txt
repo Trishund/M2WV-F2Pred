@@ -1,0 +1,5 @@
+winning_approach: SMOTE
+criterion_1_ext_mcc: undersampling=0.6407 SMOTE=0.6844 winner=SMOTE
+criterion_2_test_f1: undersampling=0.8923 SMOTE=0.8020 winner=undersampling
+median_ext_mcc: undersampling=0.6508 SMOTE=0.7000
+top_quartile_ext_mcc: undersampling=0.7017 SMOTE=0.7509

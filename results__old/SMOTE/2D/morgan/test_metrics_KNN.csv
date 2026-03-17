@@ -1,0 +1,2 @@
+algorithm,descriptor,dataset,pipeline,test_accuracy,test_precision,test_recall,test_specificity,test_f1,test_auc,test_mcc,test_bacc,n_test_compounds,n_test_active,n_test_inactive
+KNN,morgan,SMOTE,A,0.8333333333333334,0.6111111111111112,0.9166666666666666,0.8055555555555556,0.7333333333333333,0.9108796296296295,0.6459751934999393,0.8611111111111112,48,12,36

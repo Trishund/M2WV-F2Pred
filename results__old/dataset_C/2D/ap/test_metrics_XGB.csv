@@ -1,0 +1,2 @@
+algorithm,descriptor,dataset,pipeline,test_accuracy,test_precision,test_recall,test_specificity,test_f1,test_auc,test_mcc,test_bacc,n_test_compounds,n_test_active,n_test_inactive
+XGB,ap,dataset_C,B,0.875,0.8,1.0,0.75,0.8888888888888888,0.9826388888888888,0.7745966692414834,0.875,24,12,12

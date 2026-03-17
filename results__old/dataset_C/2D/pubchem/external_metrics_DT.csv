@@ -1,0 +1,2 @@
+algorithm,descriptor,dataset,pipeline,external_accuracy,external_precision,external_recall,external_specificity,external_f1,external_auc,external_mcc,external_bacc,n_external_compounds,n_external_active,n_external_inactive
+DT,pubchem,dataset_C,B,0.75,0.6785714285714286,0.95,0.55,0.7916666666666666,0.77375,0.545544725589981,0.75,40,20,20

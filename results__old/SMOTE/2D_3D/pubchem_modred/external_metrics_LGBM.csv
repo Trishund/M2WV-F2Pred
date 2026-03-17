@@ -1,0 +1,2 @@
+algorithm,descriptor,dataset,pipeline,external_accuracy,external_precision,external_recall,external_specificity,external_f1,external_auc,external_mcc,external_bacc,n_external_compounds,n_external_active,n_external_inactive
+LGBM,pubchem_modred,SMOTE,B,0.875,0.9411764705882353,0.8,0.95,0.8648648648648649,0.955,0.7585826061362605,0.875,40,20,20

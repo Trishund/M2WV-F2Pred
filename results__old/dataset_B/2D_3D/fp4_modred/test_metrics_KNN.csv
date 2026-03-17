@@ -1,0 +1,2 @@
+algorithm,descriptor,dataset,pipeline,test_accuracy,test_precision,test_recall,test_specificity,test_f1,test_auc,test_mcc,test_bacc,n_test_compounds,n_test_active,n_test_inactive
+KNN,fp4_modred,dataset_B,A,0.9583333333333334,0.9230769230769231,1.0,0.9166666666666666,0.96,1.0,0.9198662110077999,0.9583333333333333,24,12,12

@@ -1,0 +1,2 @@
+algorithm,descriptor,dataset,pipeline,test_accuracy,test_precision,test_recall,test_specificity,test_f1,test_auc,test_mcc,test_bacc,n_test_compounds,n_test_active,n_test_inactive
+KNN,pubchem,SMOTE,A,0.8958333333333334,0.7692307692307693,0.8333333333333334,0.9166666666666666,0.8,0.9837962962962963,0.7307981486470352,0.875,48,12,36

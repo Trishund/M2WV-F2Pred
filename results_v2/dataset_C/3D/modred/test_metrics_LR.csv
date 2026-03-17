@@ -1,0 +1,2 @@
+algorithm,descriptor,dataset,pipeline,test_accuracy,test_precision,test_recall,test_specificity,test_f1,test_auc,test_mcc,test_bacc,n_test_compounds,n_test_active,n_test_inactive
+LR,modred,dataset_C,A,0.7083333333333334,0.6923076923076923,0.75,0.6666666666666666,0.72,0.8472222222222222,0.4181210050035454,0.7083333333333333,24,12,12

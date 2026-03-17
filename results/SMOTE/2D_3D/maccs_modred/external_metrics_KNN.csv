@@ -1,0 +1,2 @@
+algorithm,descriptor,dataset,pipeline,external_accuracy,external_precision,external_recall,external_specificity,external_f1,external_auc,external_mcc,external_bacc,n_external_compounds,n_external_active,n_external_inactive
+KNN,maccs_modred,SMOTE,A,0.85,0.85,0.85,0.85,0.85,0.93,0.7,0.85,40,20,20

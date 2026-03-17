@@ -1,0 +1,29 @@
+{
+  "algorithm": "KNN",
+  "pipeline": "A",
+  "descriptor": "ap_modred",
+  "dataset": "dataset_A",
+  "approach": "undersampling",
+  "scaling": "StandardScaler",
+  "lasso_alpha": 0.01,
+  "n_features_after_variance": 222,
+  "n_features_after_correlation": 142,
+  "n_features_after_lasso": 40,
+  "lasso_fallback_triggered": false,
+  "n_rfe_target": 20,
+  "n_features_after_rfe": 20,
+  "model_params": {
+    "algorithm": "auto",
+    "leaf_size": 30,
+    "metric": "euclidean",
+    "metric_params": null,
+    "n_jobs": -1,
+    "n_neighbors": 7,
+    "p": 2,
+    "weights": "distance"
+  },
+  "cv_folds": 5,
+  "train_size": 96,
+  "test_size": 24,
+  "random_state": 42
+}

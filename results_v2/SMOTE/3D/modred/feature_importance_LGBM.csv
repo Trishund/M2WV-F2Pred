@@ -1,0 +1,15 @@
+feature_name,importance
+3d_MolLogP,352
+3d_SpherocityIndex,319
+3d_PMI1,308
+3d_TPSA,299
+3d_MolWt,244
+3d_NumRotatableBonds,243
+3d_RadiusOfGyration,213
+3d_NumSaturatedRings,200
+3d_NPR1,198
+3d_NumHDonors,185
+3d_NPR2,145
+3d_NumHAcceptors,130
+3d_NumAromaticRings,97
+3d_NumAliphaticRings,93

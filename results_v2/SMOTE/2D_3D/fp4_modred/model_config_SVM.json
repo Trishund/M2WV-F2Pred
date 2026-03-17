@@ -1,0 +1,14 @@
+{
+  "algorithm": "SVM",
+  "pipeline": "A",
+  "descriptor": "fp4_modred",
+  "dataset": "SMOTE",
+  "approach": "SMOTE",
+  "smote_k_neighbors": 5,
+  "n_features_after_variance": 99,
+  "n_features_after_correlation": 79,
+  "cv_folds": 5,
+  "train_size": 192,
+  "test_size": 48,
+  "random_state": 42
+}

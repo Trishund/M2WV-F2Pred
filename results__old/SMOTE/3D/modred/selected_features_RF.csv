@@ -1,0 +1,15 @@
+feature_name,selection_stage
+3d_PMI1,smote_pipeline
+3d_NPR1,smote_pipeline
+3d_NPR2,smote_pipeline
+3d_RadiusOfGyration,smote_pipeline
+3d_SpherocityIndex,smote_pipeline
+3d_MolLogP,smote_pipeline
+3d_MolWt,smote_pipeline
+3d_NumHAcceptors,smote_pipeline
+3d_NumHDonors,smote_pipeline
+3d_NumRotatableBonds,smote_pipeline
+3d_NumAromaticRings,smote_pipeline
+3d_NumSaturatedRings,smote_pipeline
+3d_NumAliphaticRings,smote_pipeline
+3d_TPSA,smote_pipeline

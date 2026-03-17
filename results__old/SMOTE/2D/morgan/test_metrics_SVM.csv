@@ -1,0 +1,2 @@
+algorithm,descriptor,dataset,pipeline,test_accuracy,test_precision,test_recall,test_specificity,test_f1,test_auc,test_mcc,test_bacc,n_test_compounds,n_test_active,n_test_inactive
+SVM,morgan,SMOTE,A,0.8541666666666666,0.6470588235294118,0.9166666666666666,0.8333333333333334,0.7586206896551724,0.9039351851851852,0.6790438640176067,0.875,48,12,36

@@ -1,0 +1,17 @@
+3d_PMI1
+3d_PMI2
+3d_PMI3
+3d_NPR1
+3d_NPR2
+3d_RadiusOfGyration
+3d_Asphericity
+3d_MolLogP
+3d_MolWt
+3d_NumHAcceptors
+3d_NumHDonors
+3d_NumRotatableBonds
+3d_NumAromaticRings
+3d_NumSaturatedRings
+3d_NumAliphaticRings
+3d_TPSA
+3d_NumHeteroatoms

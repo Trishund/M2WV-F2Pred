@@ -1,0 +1,4 @@
+descriptor_type,n_models,mean_ext_mcc,median_ext_mcc,std_ext_mcc,mean_ext_auc,best_algorithm
+2D,140,0.6633,0.6574,0.0794,0.8978,KNN
+3D,28,0.5726,0.6,0.0857,0.8502,XGB
+2D_3D,140,0.6546,0.6541,0.0844,0.8961,KNN

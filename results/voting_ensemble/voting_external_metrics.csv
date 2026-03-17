@@ -1,0 +1,2 @@
+model,accuracy,mcc,auc,f1,sensitivity,specificity,precision,balanced_acc,TP,TN,FP,FN,n_compounds,n_active,n_inactive,threshold,n_models_used
+weighted_soft_voting,0.95,0.9045,0.9875,0.9524,1.0,0.9,0.9091,0.95,20,18,2,0,40,20,20,0.5,17

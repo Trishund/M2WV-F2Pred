@@ -1,0 +1,13 @@
+feature_name,importance
+3d_MolWt,0.18626949
+3d_NumSaturatedRings,0.1471978
+3d_TPSA,0.110734336
+3d_NumHAcceptors,0.08382516
+3d_SpherocityIndex,0.07698155
+3d_RadiusOfGyration,0.07552278
+3d_PMI1,0.06942925
+3d_NumRotatableBonds,0.05882013
+3d_MolLogP,0.054073166
+3d_NumHDonors,0.048093226
+3d_NumAromaticRings,0.044882618
+3d_NPR1,0.04417061

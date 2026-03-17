@@ -1,0 +1,2 @@
+algorithm,descriptor,dataset,pipeline,test_accuracy,test_precision,test_recall,test_specificity,test_f1,test_auc,test_mcc,test_bacc,n_test_compounds,n_test_active,n_test_inactive
+LGBM,fp4_modred,SMOTE,B,0.9166666666666666,0.75,1.0,0.8888888888888888,0.8571428571428571,0.9837962962962963,0.816496580927726,0.9444444444444444,48,12,36

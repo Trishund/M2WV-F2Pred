@@ -1,0 +1,6 @@
+feature_name,selection_stage
+3d_PMI1,rfe
+3d_SpherocityIndex,rfe
+3d_NumHAcceptors,rfe
+3d_NumSaturatedRings,rfe
+3d_TPSA,rfe

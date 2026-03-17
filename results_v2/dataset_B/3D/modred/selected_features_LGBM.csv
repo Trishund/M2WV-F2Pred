@@ -1,0 +1,13 @@
+feature_name,selection_stage
+3d_PMI1,variance+correlation
+3d_NPR1,variance+correlation
+3d_RadiusOfGyration,variance+correlation
+3d_SpherocityIndex,variance+correlation
+3d_MolLogP,variance+correlation
+3d_MolWt,variance+correlation
+3d_NumHAcceptors,variance+correlation
+3d_NumHDonors,variance+correlation
+3d_NumRotatableBonds,variance+correlation
+3d_NumAromaticRings,variance+correlation
+3d_NumSaturatedRings,variance+correlation
+3d_TPSA,variance+correlation
